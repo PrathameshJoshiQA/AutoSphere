@@ -1,0 +1,7 @@
+base\BaseTest.class
+utils\ExcelUtils.class
+pages\BasePage.class
+pages\SearchResultPage.class
+pages\HomePage.class
+utils\LogUtils.class
+utils\ScreenshotUtils.class
